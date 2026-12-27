@@ -53,6 +53,20 @@ export default function Contact() {
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
+    const whatsappNumber = "97466410548";
+    const text = [
+      "*New Website Enquiry – Fairtrade Qatar*",
+      "",
+      `*Full Name:* ${formData.fullName}`,
+      `*Email:* ${formData.email}`,
+      `*Phone:* ${formData.phone}`,
+      `*Service Required:* ${formData.service}`,
+      `*Message:* ${formData.message}`,
+    ].join("\n");
+
+    const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+
     setSubmitted(true);
 
     setTimeout(() => {
@@ -190,11 +204,11 @@ export default function Contact() {
                   >
                     <CheckCircle2 className="mb-4 h-14 w-14 text-emerald-400 sm:h-16 sm:w-16" />
                     <h4 className="mb-2 text-xl font-bold text-white sm:text-2xl">
-                      Enquiry Received!
+                      Opening WhatsApp...
                     </h4>
                     <p className="max-w-sm text-sm leading-6 text-slate-300">
-                      Thank you for reaching out. Our team will get back to you
-                      shortly.
+                      Your enquiry details have been prepared for WhatsApp.
+                      Please send the message in the WhatsApp window.
                     </p>
                   </motion.div>
                 ) : (
