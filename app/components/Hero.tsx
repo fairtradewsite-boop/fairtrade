@@ -102,7 +102,7 @@ export default function Hero() {
             className="pointer-events-none absolute inset-0 lg:hidden"
             style={{
               background:
-                "linear-gradient(to bottom, rgba(255,255,255,0.38) 0%, rgba(255,255,255,0.26) 50%, rgba(255,255,255,0.12) 100%)",
+                "linear-gradient(to bottom, rgba(255,255,255,0.82) 0%, rgba(255,255,255,0.68) 55%, rgba(255,255,255,0.45) 100%)",
             }}
           />
 
@@ -159,7 +159,7 @@ export default function Hero() {
           </motion.div>
 
           {/* Hero Content */}
-          <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-center px-4 pb-10 pt-24 sm:px-6 sm:py-16 lg:px-8 lg:py-10">
+          <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-center px-4 pb-12 pt-28 sm:px-6 sm:pb-16 sm:pt-32 lg:px-8 lg:pb-12 lg:pt-28">
             <div className="grid grid-cols-1 items-center gap-6 lg:grid-cols-12 lg:gap-8">
               <motion.div
                 variants={containerVariants}
@@ -186,9 +186,9 @@ export default function Hero() {
                 {/* Heading */}
                 <motion.h1
                   variants={itemVariants}
-                  className="mb-5 text-4xl font-black leading-[1.08] tracking-tight text-[#0b1a32] drop-shadow-sm sm:text-5xl lg:text-[48px] lg:drop-shadow-none xl:text-[54px]"
+                  className="mb-5 text-[clamp(1.5rem,6vw,1.875rem)] font-black leading-[1.1] tracking-tight text-[#0b1a32] drop-shadow-sm sm:text-5xl lg:text-[48px] lg:drop-shadow-none xl:text-[54px]"
                 >
-                  Your Trusted Partner in
+                  <span className="whitespace-nowrap">Your Trusted Partner in</span>
                   <br />
                   Construction, Trading
                   <br />
@@ -216,17 +216,17 @@ export default function Hero() {
                     href="#projects"
                     whileHover={{ scale: 1.025, y: -2 }}
                     whileTap={{ scale: 0.98 }}
-                    className="group inline-flex w-fit items-center justify-center gap-1.5 rounded-lg bg-[#1FBCFE] px-4 py-2.5 text-xs font-semibold text-white shadow-md transition-colors hover:bg-[#005ec4] sm:gap-2 sm:rounded-xl sm:px-7 sm:py-3 sm:text-[15px]"
+                    className="group inline-flex w-fit items-center justify-center gap-2 rounded-lg bg-[#1FBCFE] px-5 py-3 text-sm font-semibold text-white shadow-md transition-colors hover:bg-[#005ec4] sm:rounded-xl sm:px-7 sm:py-3 sm:text-[15px]"
                   >
                     <span>Explore Our Projects</span>
-                    <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 sm:h-4 sm:w-4" />
+                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                   </motion.a>
 
                   <motion.a
                     href="#contact"
                     whileHover={{ scale: 1.025, y: -2 }}
                     whileTap={{ scale: 0.98 }}
-                    className="inline-flex w-fit items-center justify-center rounded-lg border border-slate-400/80 bg-white/90 px-4 py-2.5 text-xs font-semibold text-[#0b1a32] backdrop-blur-sm transition-colors hover:bg-white sm:rounded-xl sm:px-7 sm:py-3 sm:text-[15px] lg:bg-white lg:backdrop-blur-none lg:hover:bg-slate-50"
+                    className="inline-flex w-fit items-center justify-center rounded-lg border border-slate-400/80 bg-white/90 px-5 py-3 text-sm font-semibold text-[#0b1a32] backdrop-blur-sm transition-colors hover:bg-white sm:rounded-xl sm:px-7 sm:py-3 sm:text-[15px] lg:bg-white lg:backdrop-blur-none lg:hover:bg-slate-50"
                   >
                     Contact Us
                   </motion.a>
