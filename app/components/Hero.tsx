@@ -186,7 +186,7 @@ export default function Hero() {
                 {/* Heading */}
                 <motion.h1
                   variants={itemVariants}
-                  className="mb-5 text-[clamp(1.5rem,6vw,1.875rem)] font-black leading-[1.1] tracking-tight text-[#0b1a32] drop-shadow-sm sm:text-5xl lg:text-[48px] lg:drop-shadow-none xl:text-[54px]"
+                  className="mb-5 text-[clamp(1.85rem,8.2vw,2.75rem)] font-black leading-[1.08] tracking-tight text-[#0b1a32] drop-shadow-sm sm:text-5xl lg:text-[48px] lg:drop-shadow-none xl:text-[54px]"
                 >
                   <span className="whitespace-nowrap">Your Trusted Partner in</span>
                   <br />
